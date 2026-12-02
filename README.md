@@ -27,3 +27,8 @@ instead of drifting into no-capture draws.
 ## Run
 
 `python3 main.py` with `MAKEFUN_ENV_URL` set to the trial env.
+
+## Verification
+
+- Hold-out trial-3 (packaged main.py): Elo 1179 over 24 games (2 wins, 17 draws, 5 losses).
+- Work-set trials 0-2 average Elo about 1163, consistent with the hold-out.
