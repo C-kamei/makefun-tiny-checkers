@@ -30,5 +30,7 @@ instead of drifting into no-capture draws.
 
 ## Verification
 
-- Hold-out trial-3 (packaged main.py): Elo 1179 over 24 games (2 wins, 17 draws, 5 losses).
-- Work-set trials 0-2 average Elo about 1163, consistent with the hold-out.
+- Hold-out trial-3 (packaged main.py): Elo 1179 over 24 games
+  (2 wins, 17 draws, 5 losses; working 1, spare_plies 616).
+- Work-set trials 0-2 average Elo about 1163, consistent with the
+  hold-out, so the packed entry carries the measured strength.
